@@ -1,0 +1,6 @@
+{
+  "name": "Ceramix Custom Cup Designer",
+  "description": "Design custom 3D cups using AI, adjusting dimensions, materials, and wrapping photos. Export to STL, OBJ, or GLB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
